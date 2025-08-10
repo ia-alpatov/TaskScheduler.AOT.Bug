@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskScheduler.AOT.Bug", "TaskScheduler.AOT.Bug\TaskScheduler.AOT.Bug.csproj", "{DF9B8AB8-CC9E-4404-9ACF-C73433580D3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF9B8AB8-CC9E-4404-9ACF-C73433580D3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF9B8AB8-CC9E-4404-9ACF-C73433580D3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF9B8AB8-CC9E-4404-9ACF-C73433580D3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF9B8AB8-CC9E-4404-9ACF-C73433580D3D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
